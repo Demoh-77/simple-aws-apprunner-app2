@@ -1,0 +1,15 @@
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swm
+*.swo
+*.DS_Store
+.git
+.github
+.idea
+.vscode
+dist
+build
